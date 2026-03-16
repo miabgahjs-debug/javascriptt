@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Chai Dhaba Counter</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f8f1e5;
+            font-family: Arial, sans-serif;
+        }
+
+        .box {
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            width: 300px;
+        }
+
+        h1 {
+            font-size: 60px;
+            margin: 20px 0;
+        }
+
+        button {
+            padding: 12px 20px;
+            font-size: 16px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            width: 120px;
+        }
+
+        .add {
+            background-color: green;
+            color: white;
+            height: 5vw;
+            bottom: 15px;
+            position: relative;
+        }
+
+        .remove {
+            height: 5vw;
+            background-color: red;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h2>☕ Chai Counter</h2>
+        <h1 id="counter">0</h1>
+
+        <button class="add" onclick="addChai()">Add Chai</button>
+        <button class="remove" onclick="removeChai()">Remove Chai</button>
+    </div>
+
+    <script>
+        let count = 0;
+
+        function addChai() {
+            count++;
+            document.getElementById("counter").innerText = count;
+        }
+
+        function removeChai() {
+            if (count > 0) {
+                count--;
+                document.getElementById("counter").innerText = count;
+            }
+        }
+    </script>
+
+</body>
+
+</html>
